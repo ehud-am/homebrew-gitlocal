@@ -1,11 +1,11 @@
 cask "gitlocal" do
-  version "0.19.2"
-  sha256 "e8232914de365301586103bfe261d08fd9fefd6c22bb733b2f6869a19ad4a8e8"
+  version "0.20.1"
+  sha256 "60ab6e4750a3a9173e59e6f6037db8449690b97311716754164eea0e0c3035a9"
 
-  url "https://github.com/ehud-am/gitlocal/releases/download/v0.19.2/GitLocal-0.19.2-macos.zip"
+  url "https://github.com/ehud-am/gitlocal/releases/download/v0.20.1/GitLocal-0.20.1-macos.zip"
   name "GitLocal"
-  desc "Local viewer for code and documents in git repositories"
-  homepage "https://github.com/ehud-am/gitlocal"
+  desc "Viewer for Word, Excel, PowerPoint, PDF and code in local git repositories"
+  homepage "https://gitlocal.dev"
 
   app "GitLocal.app"
 
